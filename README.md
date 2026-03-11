@@ -48,8 +48,7 @@ Car_Price_Prediction_ANN/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/your-username/Car_Price_Prediction_ANN.git
-cd Car_Price_Prediction_ANN
+git clone https://github.com/hamza-amjad10/Car-Price-Prediction-ANN.git
 ```
 
 2. **Create virtual environment**
@@ -111,4 +110,4 @@ Then open `http://localhost:8501` in your browser.
 
 ## 👨‍💻 Author
 
-Made with ❤️ by **[Your Name]**
+Made with ❤️ by **Hamza Amjad**
